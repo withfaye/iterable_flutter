@@ -13,8 +13,9 @@ Pod::Spec.new do |s|
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'La Haus' => 'email@example.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'iterable_flutter/Sources/iterable_flutter/**/*'
   s.dependency 'Flutter'
+  # Same version as in iterable_flutter/Package.swift: change both.
   s.dependency 'Iterable-iOS-SDK', '6.6.2'
   s.platform = :ios, '11.0'
 
